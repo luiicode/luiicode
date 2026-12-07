@@ -4,18 +4,18 @@
 
 # Hola, soy Luis Cortes 👋
 
-**Desarrollador frontend que construye interfaces web limpias y responsivas, y dashboards para negocios y startups.**
+**Desarrollador frontend: construyo dashboards y sitios web para negocios, desde los requerimientos hasta una interfaz funcional y desplegada.**
 Disponible para proyectos freelance · Remoto · Estado de México (UTC-6)
 
 ---
 
 ### 💼 Lo que puedo construir para ti
 
-- **Landing pages y sitios para negocios:** responsivos, rápidos y hechos con componentes.
 - **Dashboards e interfaces de datos:** gráficas, tablas y vistas en tiempo real conectadas a datos externos.
 - **Integraciones en el frontend:** flujos de autenticación, configuración de accesos y variables de entorno, y conexión con plataformas y APIs externas.
+- **Landing pages y sitios para negocios:** responsivos, rápidos y hechos con componentes.
 
-Convierto requerimientos complicados en interfaces limpias y bien estructuradas.
+Convierto requerimientos complicados en productos que funcionan y se pueden usar.
 
 ---
 
@@ -35,12 +35,10 @@ Convierto requerimientos complicados en interfaces limpias y bien estructuradas.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-**Aprendiendo actualmente**
+**Profundizando actualmente**
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![React](https://img.shields.io/badge/React_Hooks-61DAFB?style=flat&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
 ---
 
@@ -52,14 +50,6 @@ Convierto requerimientos complicados en interfaces limpias y bien estructuradas.
 Dashboard de analítica en tiempo real. Desarrollé la totalidad del frontend: módulos de Analytics, Ventas, Equipos y Tickets con gráficas interactivas. También configuré la integración con Salesforce Data Cloud para que los cambios del agente de IA se reflejaran en vivo en la interfaz, además del flujo de autenticación y las políticas de acceso y variables de entorno que conectan la app con Salesforce.
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `shadcn/ui` `Recharts` `Salesforce Data Cloud` `NextAuth`
-
-
-**[Home Service](https://github.com/luiicode/Home-Service)** - 
-*Proyecto de portafolio*
-
-Landing page responsiva para una empresa de construcción y remodelación de hogares: estructura por componentes, ruteo e interfaz limpia pensada para convertir visitas en contactos.
-
-`React` `TypeScript` `Vite` `React Router` `Tailwind CSS` `shadcn/ui`
 
 ---
 
